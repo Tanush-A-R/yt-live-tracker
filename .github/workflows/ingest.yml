@@ -2,7 +2,7 @@ name: ingest-youtube
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/37 * * * *"
   workflow_dispatch:
 
 jobs:
