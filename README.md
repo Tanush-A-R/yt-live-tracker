@@ -24,3 +24,5 @@ An automated pipeline that tracks India's top-50 trending YouTube videos and sho
 - `sql/`: table setup and the SQL views
 
 <img width="997" height="747" alt="image" src="https://github.com/user-attachments/assets/3be3bf4c-fbc7-40bd-a9bd-28360b755d26" />
+
+<img width="997" height="745" alt="image" src="https://github.com/user-attachments/assets/9ca6332f-1524-44ce-93fb-9c537236da96" />
